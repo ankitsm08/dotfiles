@@ -1,10 +1,10 @@
 return {
   {
-    "selimacerbas/markdown-preview.nvim",
+    "selimacerbas/mdkite.nvim",
     cmd = "MarkdownPreview",
-    dependencies = { "selimacerbas/live-server.nvim" },
+    dependencies = { "selimacerbas/kitehost.nvim" },
     config = function()
-      require("markdown_preview").setup({
+      require("mdkite").setup({
         instance_mode = "takeover", -- "takeover" (one tab) or "multi" (tab per instance)
         port = 0, -- 0 = auto (8421 for takeover, OS-assigned for multi)
         open_browser = true,

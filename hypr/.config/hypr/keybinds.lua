@@ -147,12 +147,12 @@ hl.define_submap("double-click-submap", function()
   hl.bind("mouse:272", hl.dsp.window.float({ action = "toggle" }), { click = true })
   hl.bind("mouse:273", hl.dsp.window.resize(), { mouse = true })
 
-  -- hl.bind("mouse:275", hl.dsp.window.close(), { click = true })
   hl.bind("mouse:274", hl.dsp.window.close(), { click = true })
+  hl.bind("mouse:278", hl.dsp.window.close(), { click = true })
 
   -- hl.define_submap("triple-click-submap", function() ... end)
 
-  hl.bind("mouse:276", hl.dsp.submap("reset"), { release = true })
+  hl.bind("mouse:277", hl.dsp.submap("reset"), { release = true })
   hl.bind("escape", hl.dsp.submap("reset"))
 end)
 
